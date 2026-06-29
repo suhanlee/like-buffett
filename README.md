@@ -1,6 +1,6 @@
 # Like Buffett Skill
 
-Version: 1.1.0.0  
+Version: 1.1.0.1  
 Author: like-buffett contributors
 
 This project is a Codex- and Claude-compatible Agent Skill for screening Korean and U.S.-listed equities through a Buffett/Munger-style long-term compounder lens. It is designed to reproduce the research process used in the Korean hidden-compounder reports: candidate screening, five-axis scoring, market position review, competitor review, brand assessment, future trend linkage, financial quality review, intrinsic value calculation, and 10x/100x scenario analysis.
@@ -27,13 +27,7 @@ The skill uses the open Agent Skills folder pattern: one top-level folder with a
 
 ### Claude
 
-Create a clean zip and upload it as a custom Skill in Claude, or place the folder in a Claude Code plugin/skill location according to your workspace setup.
-
-```bash
-make package
-```
-
-The zip is written to `dist/like-buffett-skill.zip` and excludes local audit artifacts, caches, and macOS resource metadata.
+Place the folder in a Claude Code plugin or skill location according to your workspace setup.
 
 ### Codex local
 
@@ -50,10 +44,6 @@ For a repository-scoped skill:
 mkdir -p .agents/skills
 cp -R like-buffett-skill .agents/skills/like-buffett
 ```
-
-### OpenAI hosted skill upload
-
-Upload `dist/like-buffett-skill.zip` after running `make package`.
 
 ## Quick start
 

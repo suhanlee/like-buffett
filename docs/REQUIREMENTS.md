@@ -43,7 +43,7 @@ The project must be valid as an Agent Skill folder:
 - Required `SKILL.md` file.
 - YAML frontmatter with `name` and `description`.
 - Optional `scripts/`, `references/`, `templates/`, `assets/`, and `agents/` directories.
-- Folder can be zipped and uploaded or placed into a local skill path.
+- Folder can be placed into a local skill path.
 
 The project should also include:
 
@@ -222,7 +222,7 @@ Every generated report must:
 
 ## 11. Acceptance criteria
 
-The delivered ZIP is acceptable if:
+The delivered skill folder is acceptable if:
 
 - It contains one top-level folder.
 - The top-level folder has `SKILL.md` with valid `name` and `description`.
@@ -230,7 +230,7 @@ The delivered ZIP is acceptable if:
 - Validation and test scripts pass.
 - Example scoring and markdown report generation run successfully.
 - Example intrinsic value calculation runs successfully.
-- The package can be installed as a Claude custom skill or Codex skill folder.
+- The folder can be installed as a Claude or Codex skill folder.
 
 ## 12. Future enhancements
 

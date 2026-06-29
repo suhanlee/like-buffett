@@ -1,6 +1,6 @@
 [project]
 name = "like-buffett-skill"
-version = "1.1.0.0"
+version = "1.1.0.1"
 description = "Agent Skill for Buffett-style compounder stock research and intrinsic value calculation across Korea and U.S. listed equities"
 requires-python = ">=3.10"
 authors = [{ name = "like-buffett contributors" }]
