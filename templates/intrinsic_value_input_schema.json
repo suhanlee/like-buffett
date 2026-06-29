@@ -1,0 +1,43 @@
+{
+  "ticker": "string",
+  "company_name": "string",
+  "currency": "KRW or USD",
+  "unit": "ones | thousands | millions | billions | trillions",
+  "owner_earnings": 0,
+  "shares_outstanding": 0,
+  "net_cash": 0,
+  "current_price": 0,
+  "discount_rate": 0.1,
+  "terminal_growth_rate": 0.025,
+  "margin_of_safety": 0.3,
+  "projection_years": 10,
+  "growth_rate": 0.06,
+  "growth_rates": [0.08, 0.08, 0.07, 0.07, 0.06, 0.06, 0.05, 0.05, 0.04, 0.04],
+  "owner_earnings_note": "How owner earnings were derived",
+  "sources": [
+    {
+      "title": "string",
+      "publisher": "string",
+      "url": "string",
+      "accessed": "YYYY-MM-DD",
+      "supports": "string"
+    }
+  ],
+  "scenarios": {
+    "bear": {
+      "owner_earnings": 0,
+      "growth_rate": 0.03,
+      "discount_rate": 0.11,
+      "terminal_growth_rate": 0.01,
+      "margin_of_safety": 0.35
+    },
+    "base": {
+      "growth_rate": 0.06
+    },
+    "bull": {
+      "growth_rate": 0.09,
+      "discount_rate": 0.095,
+      "terminal_growth_rate": 0.03
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ticker": "000000",
+  "company_name": "Sample Medical Automation",
+  "currency": "KRW",
+  "unit": "billions",
+  "owner_earnings": 13,
+  "shares_outstanding": 10000000,
+  "net_cash": 40,
+  "current_price": 18000,
+  "discount_rate": 0.1,
+  "terminal_growth_rate": 0.025,
+  "margin_of_safety": 0.3,
+  "projection_years": 10,
+  "growth_rate": 0.08,
+  "owner_earnings_note": "Example only: free cash flow used as owner earnings proxy.",
+  "sources": [
+    {
+      "title": "Example filing",
+      "publisher": "Internal example",
+      "url": "https://example.com/filing",
+      "accessed": "2026-06-29",
+      "supports": "Example owner earnings, shares, cash, and debt"
+    }
+  ],
+  "scenarios": {
+    "bear": {
+      "growth_rate": 0.04,
+      "discount_rate": 0.11,
+      "terminal_growth_rate": 0.01,
+      "margin_of_safety": 0.35
+    },
+    "base": {
+      "growth_rate": 0.08
+    },
+    "bull": {
+      "growth_rate": 0.11,
+      "discount_rate": 0.095,
+      "terminal_growth_rate": 0.03,
+      "margin_of_safety": 0.25
+    }
+  }
+}

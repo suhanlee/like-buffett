@@ -1,0 +1,11 @@
+interface:
+  display_name: "Like Buffett"
+  short_description: "Find, value, and report on Korea and U.S. long-term compounder candidates."
+  icon_small: "../assets/icon.svg"
+  icon_large: "../assets/cover.png"
+  brand_color: "#1F2937"
+  default_prompt: "Use the like-buffett skill to screen Korean and U.S.-listed stocks for 10x and 100x long-term potential, calculate intrinsic value where relevant, then produce a sourced report."
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools: []

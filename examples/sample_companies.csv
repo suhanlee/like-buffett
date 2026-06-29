@@ -1,0 +1,4 @@
+ticker,exchange,company,market,currency,market_cap,revenue_ttm,revenue_cagr_3y,gross_margin,operating_margin,net_margin,roe,roic,fcf_margin,net_debt_to_ebitda,debt_to_equity,share_count_cagr_3y,per,pbr,ev_ebitda,fcf_yield,dividend_yield,founder_led,recurring_revenue_score,runway_score,moat_manual_score,notes,source,source_date
+000000,KOSDAQ,Sample Medical Automation,Korea,KRW,250,120,18,55,19,14,17,15,11,-0.2,20,0.5,13,2.1,9,6,1.2,yes,4,4,4,"B2B medical automation device with consumables",Example only,2026-06-29
+SAMP,Nasdaq,Sample AI Diagnostics,United States,USD,450,80,45,72,-20,-35,-18,-12,-30,0,10,4.8,,8.0,,,-0.0,yes,3,5,3,"High-risk AI medical software, pre-profit",Example only,2026-06-29
+111111,KOSDAQ,Sample Industrial Materials,Korea,KRW,900,300,12,38,14,9,11,10,8,1.1,60,0.2,9,1.0,7,7,2.0,no,3,3.5,3.5,"Industrial materials with global niche",Example only,2026-06-29

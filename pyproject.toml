@@ -1,0 +1,11 @@
+[project]
+name = "like-buffett-skill"
+version = "1.1.0.0"
+description = "Agent Skill for Buffett-style compounder stock research and intrinsic value calculation across Korea and U.S. listed equities"
+requires-python = ">=3.10"
+authors = [{ name = "like-buffett contributors" }]
+license = "MIT"
+
+[tool.like_buffett]
+default_universe = ["KRX", "NYSE", "Nasdaq", "NYSE American"]
+default_horizon_years = 10

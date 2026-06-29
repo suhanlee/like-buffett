@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "author": "like-buffett contributors",
+  "cards": [
+    {
+      "ticker": "string",
+      "exchange": "string",
+      "company_name": "string",
+      "market": "Korea or United States",
+      "currency": "KRW or USD",
+      "market_cap": "string with units",
+      "category": "Buffett-style priority | 10x realistic | 100x optionality | watchlist | reject",
+      "business_summary": "string",
+      "market_position": "string with evidence",
+      "competitors": {
+        "direct": ["string"],
+        "adjacent": ["string"],
+        "global_peers": ["string"]
+      },
+      "brand_recognition": "string",
+      "future_trends": ["string"],
+      "financial_snapshot": {
+        "revenue": "string",
+        "operating_profit": "string",
+        "net_income": "string",
+        "free_cash_flow": "string",
+        "balance_sheet": "string",
+        "roe_roic": "string",
+        "period": "string"
+      },
+      "intrinsic_value": {
+        "currency": "KRW or USD",
+        "owner_earnings": "string with units",
+        "discount_rate": "string",
+        "terminal_growth_rate": "string",
+        "net_cash": "string with units",
+        "shares_outstanding": "string",
+        "intrinsic_value_per_share": "string or number",
+        "buy_below_price": "string or number",
+        "current_price": "string or number",
+        "upside_downside_to_intrinsic_value": "string or number",
+        "owner_earnings_note": "string"
+      },
+      "strengths": ["string"],
+      "weaknesses": ["string"],
+      "ten_x_path": "string",
+      "hundred_x_optionality": "string",
+      "falsification_checklist": ["string"],
+      "scores": {
+        "understandability": 0,
+        "moat": 0,
+        "financial_quality": 0,
+        "runway": 0,
+        "valuation": 0,
+        "composite": 0
+      },
+      "score_rationales": {
+        "understandability": "string",
+        "moat": "string",
+        "financial_quality": "string",
+        "runway": "string",
+        "valuation": "string",
+        "composite": "string"
+      },
+      "sources": [
+        {
+          "title": "string",
+          "publisher": "string",
+          "url": "string",
+          "accessed": "YYYY-MM-DD",
+          "supports": "string"
+        }
+      ]
+    }
+  ]
+}

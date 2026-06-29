@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "author": "like-buffett contributors",
+  "title": "Sample Buffett-Style Compounder Research Report",
+  "universe": "Example companies only",
+  "cards": [
+    {
+      "ticker": "000000",
+      "exchange": "KOSDAQ",
+      "company_name": "Sample Medical Automation",
+      "market": "Korea",
+      "currency": "KRW",
+      "market_cap": "KRW 250bn",
+      "category": "10x realistic",
+      "business_summary": "A sample B2B medical automation company selling devices, maintenance, and consumables.",
+      "market_position": "Example only: positioned as a niche automation supplier with repeat purchase potential.",
+      "competitors": {
+        "direct": ["Sample Global Automation A", "Sample Japan Automation B"],
+        "adjacent": ["Manual workflow", "Hospital software vendors"],
+        "global_peers": ["Omnicell", "BD"]
+      },
+      "brand_recognition": "Low consumer recognition but moderate professional buyer recognition in its niche.",
+      "future_trends": ["Aging population", "Healthcare labor shortage", "Medication safety automation"],
+      "financial_snapshot": {
+        "revenue": "KRW 120bn",
+        "operating_profit": "KRW 23bn",
+        "net_income": "KRW 17bn",
+        "free_cash_flow": "KRW 13bn",
+        "balance_sheet": "Net cash example",
+        "roe_roic": "ROE 17%, ROIC 15%",
+        "period": "Example FY2025"
+      },
+      "intrinsic_value": {
+        "currency": "KRW",
+        "owner_earnings": "KRW 13bn",
+        "discount_rate": "10%",
+        "terminal_growth_rate": "2.5%",
+        "net_cash": "KRW 40bn",
+        "shares_outstanding": "10,000,000",
+        "intrinsic_value_per_share": 30556.64,
+        "buy_below_price": 21389.65,
+        "current_price": 18000,
+        "upside_downside_to_intrinsic_value": "69.76%",
+        "owner_earnings_note": "Example only: free cash flow used as owner earnings proxy."
+      },
+      "strengths": ["Understandable automation business", "Possible consumables and service layer", "Long-term healthcare labor trend"],
+      "weaknesses": ["Small company execution risk", "Customer concentration risk", "Global competitors have more capital"],
+      "ten_x_path": "Revenue grows 5x over a decade, margins improve, and the market rerates it from niche hardware to automation platform.",
+      "hundred_x_optionality": "Only possible if it becomes a global category platform; not a base case.",
+      "falsification_checklist": ["Service/consumables revenue fails to scale", "Major customers switch suppliers", "Margins fall as overseas growth accelerates"],
+      "scores": {
+        "understandability": 4,
+        "moat": 4,
+        "financial_quality": 4,
+        "runway": 4,
+        "valuation": 3.5,
+        "composite": 3.93
+      },
+      "score_rationales": {
+        "understandability": "Clear device and consumables business model.",
+        "moat": "Niche installed base and workflow integration.",
+        "financial_quality": "Example company has good margins and net cash.",
+        "runway": "Healthcare automation trend is durable.",
+        "valuation": "Fair but not obviously distressed.",
+        "composite": "Strong watchlist candidate."
+      },
+      "sources": [
+        {
+          "title": "Example source",
+          "publisher": "Internal example",
+          "url": "https://example.com/source",
+          "accessed": "2026-06-29",
+          "supports": "Example data only"
+        }
+      ]
+    }
+  ]
+}
