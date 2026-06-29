@@ -27,13 +27,7 @@ The skill uses the open Agent Skills folder pattern: one top-level folder with a
 
 ### Claude
 
-Create a clean zip and upload it as a custom Skill in Claude, or place the folder in a Claude Code plugin/skill location according to your workspace setup.
-
-```bash
-make package
-```
-
-The zip is written to `dist/like-buffett-skill.zip` and excludes local audit artifacts, caches, and macOS resource metadata.
+Place the folder in a Claude Code plugin or skill location according to your workspace setup.
 
 ### Codex local
 
@@ -50,10 +44,6 @@ For a repository-scoped skill:
 mkdir -p .agents/skills
 cp -R like-buffett-skill .agents/skills/like-buffett
 ```
-
-### OpenAI hosted skill upload
-
-Upload `dist/like-buffett-skill.zip` after running `make package`.
 
 ## Quick start
 

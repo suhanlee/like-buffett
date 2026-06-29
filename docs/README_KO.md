@@ -15,13 +15,7 @@
 
 ### Claude
 
-깨끗한 ZIP을 만든 뒤 Claude custom Skill로 업로드하거나, 사용 중인 Claude Code skill 위치에 배치합니다.
-
-```bash
-make package
-```
-
-ZIP은 `dist/like-buffett-skill.zip`에 생성되며, 로컬 감사 산출물, 캐시, macOS 리소스 메타데이터를 제외합니다.
+사용 중인 Claude Code plugin 또는 skill 위치에 폴더를 배치합니다.
 
 ### Codex 로컬
 
