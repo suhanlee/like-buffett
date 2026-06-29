@@ -1,6 +1,6 @@
 # Like Buffett Skill
 
-Version: 1.1.0.0  
+Version: 1.1.0.1  
 Author: like-buffett contributors
 
 This project is a Codex- and Claude-compatible Agent Skill for screening Korean and U.S.-listed equities through a Buffett/Munger-style long-term compounder lens. It is designed to reproduce the research process used in the Korean hidden-compounder reports: candidate screening, five-axis scoring, market position review, competitor review, brand assessment, future trend linkage, financial quality review, intrinsic value calculation, and 10x/100x scenario analysis.

@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.0.1] - 2026-06-29
+
+- Removed stale ZIP upload installation guidance from English and Korean docs.
+- Updated skill acceptance criteria to describe folder-based installation instead of ZIP packaging.
+
 ## [1.1.0.0] - 2026-06-29
 
 - Added Buffett-style intrinsic value workflow for specific stocks.
